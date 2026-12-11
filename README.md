@@ -1,6 +1,7 @@
 <div align="center">
   <img src="spoof.png" alt="Spoof Hub">
   <br>
+	<br>
   <small>Spoof Hub, Keyless, Free and 10+ Games.</small>
 </div>   
 
